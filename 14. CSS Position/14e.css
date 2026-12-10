@@ -1,0 +1,35 @@
+.flexbox{
+    display: flex;
+    align-items:center;
+    justify-content:space-between;
+    background-color: rgb(232, 232, 167);
+    position: fixed;
+    top:0;
+    left: 0;
+    right: 0;
+    padding-top: 10px;
+  padding-bottom: 10px;
+  padding-left: 50px;
+  padding-right: 50px;
+
+}
+.left-section{
+    display: flex;
+    align-items: center;
+
+     
+}
+.profile-pic{
+    width: 40px;
+    height: 40px;
+    border-radius: 20px;
+    object-fit: cover;
+    margin-right: 10px;
+}
+.name{
+    font-weight: bold;
+ }
+body{
+    height: 3000px;
+    background-color: aliceblue;
+}

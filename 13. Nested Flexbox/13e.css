@@ -1,0 +1,33 @@
+div{
+    font-family: Arial;
+}
+.container{
+    width:400px;
+
+}
+.email{
+    display:flex;
+    flex-direction: row;
+    align-items: center;
+}
+.sender-pic {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  border-radius: 25px;
+}
+.email-content{
+    display:flex;
+    flex-direction: column;
+    flex:1;
+
+
+}
+.email-header{
+    display:flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    
+
+}
