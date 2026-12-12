@@ -4,8 +4,29 @@
     <title>DOM</title>
   </head>
   <body>
+    <input placeholder="Name" class="text"
+    onkeydown="
+    run(event)">
+
+    <button onclick="
+    run();
+
+   ">Submit</button>
+
+    <p class="display"></p>
     <script>
-       
+      function run(event){
+        const inputE = document.querySelector('.text');
+        if(!event || event.key === 'Enter'){
+          document.querySelector('.display')
+         .innerHTML =`Your name is: ${inputE.value}`;
+
+        }
+
+
+
+      }
     </script>
+     
   </body>
 </html>
